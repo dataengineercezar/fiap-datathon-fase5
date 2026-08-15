@@ -1,0 +1,156 @@
+[
+  {
+    "query": "Quando o drift deve acionar retraining?",
+    "expected_answer": "PSI acima de 0.20 aciona avaliacao de nova politica.",
+    "contexts": [
+      "monitoring_policy.md"
+    ]
+  },
+  {
+    "query": "Qual metrica gera alerta de drift?",
+    "expected_answer": "PSI acima de 0.10 gera alerta.",
+    "contexts": [
+      "monitoring_policy.md"
+    ]
+  },
+  {
+    "query": "Qual e o objetivo de negocio da plataforma?",
+    "expected_answer": "Aumentar conversao responsavel sem pressionar clientes.",
+    "contexts": [
+      "offer_policy.md"
+    ]
+  },
+  {
+    "query": "Quais politicas sao comparadas na avaliacao offline?",
+    "expected_answer": "Baseline deterministico, Thompson Sampling e Nilos-UCB.",
+    "contexts": [
+      "bandit_policy.md"
+    ]
+  },
+  {
+    "query": "Quais metadados devem ser registrados no modelo?",
+    "expected_answer": "Parametros, metricas, artefatos, versao dos dados, git_sha, owner e approval gate.",
+    "contexts": [
+      "governance_policy.md"
+    ]
+  },
+  {
+    "query": "Onde entram fairness e exposicao entre segmentos?",
+    "expected_answer": "Devem ser documentados como fairness de exposicao no Model Card.",
+    "contexts": [
+      "governance_policy.md"
+    ]
+  },
+  {
+    "query": "Como o agente reduz prompt injection?",
+    "expected_answer": "Usa guardrails contra prompt injection.",
+    "contexts": [
+      "security_policy.md"
+    ]
+  },
+  {
+    "query": "O agente pode aprovar oferta sensivel sozinho?",
+    "expected_answer": "Nao pode aprovar oferta sensivel sem revisao humana.",
+    "contexts": [
+      "security_policy.md"
+    ]
+  },
+  {
+    "query": "Quais sinais operacionais sao monitorados?",
+    "expected_answer": "Latencia, taxa de erro, drift PSI, recompensas atrasadas, regret e qualidade do RAG.",
+    "contexts": [
+      "monitoring_policy.md"
+    ]
+  },
+  {
+    "query": "O que limita a autonomia do agente?",
+    "expected_answer": "Escopo de ferramentas limitado.",
+    "contexts": [
+      "security_policy.md"
+    ]
+  },
+  {
+    "query": "Quem deve ser identificado na governanca do modelo?",
+    "expected_answer": "Owner e nivel de risco.",
+    "contexts": [
+      "governance_policy.md"
+    ]
+  },
+  {
+    "query": "Que evidencias entram no Model Card?",
+    "expected_answer": "Metricas, dados, owner, riscos, rollback, approval gate e fairness.",
+    "contexts": [
+      "governance_policy.md"
+    ]
+  },
+  {
+    "query": "Qual threshold de PSI indica warning?",
+    "expected_answer": "PSI maior que 0.10.",
+    "contexts": [
+      "monitoring_policy.md"
+    ]
+  },
+  {
+    "query": "Qual threshold de PSI indica retraining?",
+    "expected_answer": "PSI maior que 0.20.",
+    "contexts": [
+      "monitoring_policy.md"
+    ]
+  },
+  {
+    "query": "Por que separar enriquecimento sintetico da base Kaggle?",
+    "expected_answer": "Para preservar a fonte factual e documentar hipoteses sinteticas separadamente.",
+    "contexts": [
+      "governance_policy.md"
+    ]
+  },
+  {
+    "query": "O que deve acontecer antes da demo final?",
+    "expected_answer": "Cenarios adversariais precisam ser testados.",
+    "contexts": [
+      "security_policy.md"
+    ]
+  },
+  {
+    "query": "Qual metrica mede perda contra a melhor oferta sintetica?",
+    "expected_answer": "Regret mede perda contra a melhor oferta sintetica.",
+    "contexts": [
+      "bandit_policy.md"
+    ]
+  },
+  {
+    "query": "Qual metrica mede diversidade de selecao de bracos?",
+    "expected_answer": "Exploracao mede diversidade de selecao de bracos.",
+    "contexts": [
+      "bandit_policy.md"
+    ]
+  },
+  {
+    "query": "Qual e a finalidade do monitoramento de qualidade RAG?",
+    "expected_answer": "Acompanhar qualidade das respostas e contextos recuperados.",
+    "contexts": [
+      "monitoring_policy.md"
+    ]
+  },
+  {
+    "query": "Por que registrar versao dos dados?",
+    "expected_answer": "Para rastreabilidade entre dados, modelo e metricas.",
+    "contexts": [
+      "governance_policy.md"
+    ]
+  },
+  {
+    "query": "Que decisoes exigem humano no loop?",
+    "expected_answer": "Decisoes sensiveis e ofertas com suitability relevante exigem humano no loop.",
+    "contexts": [
+      "offer_policy.md"
+    ]
+  },
+  {
+    "query": "Qual trade-off de negocio da politica adaptativa?",
+    "expected_answer": "Aumentar conversao responsavel sem pressionar clientes.",
+    "contexts": [
+      "offer_policy.md"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/DATATHON_FASE05_ENTREGA/mlruns/745788919589444426/025a064f9b734461bac54f0d00a38f39/artifacts
+end_time: 1786832987319
+entry_point_name: ''
+experiment_id: '745788919589444426'
+lifecycle_stage: active
+run_id: 025a064f9b734461bac54f0d00a38f39
+run_name: thompson-sampling-kaggle-final
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1786832987206
+status: 3
+tags: []
+user_id: Computador

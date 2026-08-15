@@ -1,0 +1,34 @@
+{
+  "static_baseline": {
+    "policy": "static_baseline",
+    "impressions": 41188.0,
+    "total_reward": 5730.0,
+    "conversion_rate": 0.13911818976400894,
+    "cumulative_regret": 3123.2600000012626,
+    "exploration_rate": 0.0
+  },
+  "segment_baseline": {
+    "policy": "segment_baseline",
+    "impressions": 41188.0,
+    "total_reward": 8885.0,
+    "conversion_rate": 0.21571817034087598,
+    "cumulative_regret": 0.0,
+    "exploration_rate": 0.5777168107215693
+  },
+  "thompson_sampling": {
+    "policy": "thompson_sampling",
+    "impressions": 41188.0,
+    "total_reward": 8799.0,
+    "conversion_rate": 0.21363018354860638,
+    "cumulative_regret": 79.21499999999968,
+    "exploration_rate": 0.5808487909099738
+  },
+  "nilos_ucb": {
+    "policy": "nilos_ucb",
+    "impressions": 41188.0,
+    "total_reward": 8354.0,
+    "conversion_rate": 0.2028260658444207,
+    "cumulative_regret": 537.5900000000047,
+    "exploration_rate": 0.5853889482373507
+  }
+}

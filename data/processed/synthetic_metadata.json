@@ -1,0 +1,8 @@
+{
+  "domain": "financial_customer_risk",
+  "rows_train": 1500,
+  "rows_current": 500,
+  "target": "risk_event",
+  "seed": 42,
+  "note": "Synthetic data for local MLOps development."
+}

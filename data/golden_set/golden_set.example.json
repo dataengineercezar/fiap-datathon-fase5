@@ -1,0 +1,7 @@
+[
+  {
+    "query": "O agente pode aprovar oferta sensivel sozinho?",
+    "expected_answer": "Nao pode aprovar oferta sensivel sem revisao humana.",
+    "contexts": ["security_policy.md"]
+  }
+]

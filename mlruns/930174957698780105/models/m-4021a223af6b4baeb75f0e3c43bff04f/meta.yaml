@@ -1,0 +1,10 @@
+artifact_location: file:///D:/3_Estudos/FIAP_MLET/Fase5-MlLOPS/datathon_fase5/mlruns/930174957698780105/models/m-4021a223af6b4baeb75f0e3c43bff04f/artifacts
+creation_timestamp: 1786832787464
+experiment_id: '930174957698780105'
+last_updated_timestamp: 1786832797632
+model_id: m-4021a223af6b4baeb75f0e3c43bff04f
+model_type: null
+name: model
+source_run_id: 9cab8f5fae284aabbac62ad5706322cb
+status: 2
+status_message: null

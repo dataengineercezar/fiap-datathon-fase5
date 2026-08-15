@@ -1,0 +1,33 @@
+{
+  "overall_status": "ok",
+  "columns": {
+    "age": {
+      "psi": 0.017792195889884524,
+      "status": "ok"
+    },
+    "balance": {
+      "psi": 0.00527950334296647,
+      "status": "ok"
+    },
+    "day": {
+      "psi": 0.0356242477258015,
+      "status": "ok"
+    },
+    "campaign": {
+      "psi": 0.011747712358810931,
+      "status": "ok"
+    },
+    "pdays": {
+      "psi": 0.003959124246958941,
+      "status": "ok"
+    },
+    "previous": {
+      "psi": 0.005927596973133808,
+      "status": "ok"
+    },
+    "converted": {
+      "psi": 0.008262423835258935,
+      "status": "ok"
+    }
+  }
+}

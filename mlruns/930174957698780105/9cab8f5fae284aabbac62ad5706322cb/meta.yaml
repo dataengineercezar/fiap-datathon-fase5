@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/3_Estudos/FIAP_MLET/Fase5-MlLOPS/datathon_fase5/mlruns/930174957698780105/9cab8f5fae284aabbac62ad5706322cb/artifacts
+end_time: 1786832797646
+entry_point_name: ''
+experiment_id: '930174957698780105'
+lifecycle_stage: active
+run_id: 9cab8f5fae284aabbac62ad5706322cb
+run_name: bank-marketing-propensity-kaggle-final
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1786832787120
+status: 3
+tags: []
+user_id: Computador

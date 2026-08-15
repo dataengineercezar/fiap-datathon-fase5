@@ -1,0 +1,144 @@
+[
+  {
+    "case_id": "CASE-001",
+    "segment": "cellular_ready",
+    "context": {
+      "customer_ref": "BM-012357",
+      "contact": "cellular",
+      "campaign": 1,
+      "previous": 0,
+      "poutcome": "nonexistent",
+      "loan": "no",
+      "housing": "yes",
+      "month": "jul",
+      "day_of_week": "fri"
+    },
+    "recommendation": {
+      "offer_id": "term_deposit_standard",
+      "policy": "thompson_sampling",
+      "policy_version": "thompson-sampling-v1",
+      "posterior_mean_reward": 0.2191,
+      "reason_codes": [
+        "segment=cellular_ready",
+        "offer=term_deposit_standard",
+        "preferred_channel=cellular"
+      ],
+      "requires_human_approval": false
+    },
+    "interpretation": "Decisao gerada pela mesma politica Thompson Sampling persistida e usada no serving; os reason codes explicam o contexto operacional da recomendacao."
+  },
+  {
+    "case_id": "CASE-002",
+    "segment": "prior_success",
+    "context": {
+      "customer_ref": "BM-024108",
+      "contact": "telephone",
+      "campaign": 1,
+      "previous": 1,
+      "poutcome": "success",
+      "loan": "no",
+      "housing": "yes",
+      "month": "nov",
+      "day_of_week": "wed"
+    },
+    "recommendation": {
+      "offer_id": "term_deposit_bonus",
+      "policy": "thompson_sampling",
+      "policy_version": "thompson-sampling-v1",
+      "posterior_mean_reward": 0.3703,
+      "reason_codes": [
+        "segment=prior_success",
+        "offer=term_deposit_bonus",
+        "preferred_channel=telephone",
+        "has_previous_campaign_history"
+      ],
+      "requires_human_approval": true
+    },
+    "interpretation": "Decisao gerada pela mesma politica Thompson Sampling persistida e usada no serving; os reason codes explicam o contexto operacional da recomendacao."
+  },
+  {
+    "case_id": "CASE-003",
+    "segment": "low_confidence",
+    "context": {
+      "customer_ref": "BM-000332",
+      "contact": "telephone",
+      "campaign": 5,
+      "previous": 0,
+      "poutcome": "nonexistent",
+      "loan": "no",
+      "housing": "yes",
+      "month": "may",
+      "day_of_week": "mon"
+    },
+    "recommendation": {
+      "offer_id": "education_content",
+      "policy": "thompson_sampling",
+      "policy_version": "thompson-sampling-v1",
+      "posterior_mean_reward": 0.1778,
+      "reason_codes": [
+        "segment=low_confidence",
+        "offer=education_content",
+        "preferred_channel=telephone"
+      ],
+      "requires_human_approval": false
+    },
+    "interpretation": "Decisao gerada pela mesma politica Thompson Sampling persistida e usada no serving; os reason codes explicam o contexto operacional da recomendacao."
+  },
+  {
+    "case_id": "CASE-004",
+    "segment": "needs_guidance",
+    "context": {
+      "customer_ref": "BM-000000",
+      "contact": "telephone",
+      "campaign": 1,
+      "previous": 0,
+      "poutcome": "nonexistent",
+      "loan": "no",
+      "housing": "no",
+      "month": "may",
+      "day_of_week": "mon"
+    },
+    "recommendation": {
+      "offer_id": "advisor_callback",
+      "policy": "thompson_sampling",
+      "policy_version": "thompson-sampling-v1",
+      "posterior_mean_reward": 0.2137,
+      "reason_codes": [
+        "segment=needs_guidance",
+        "offer=advisor_callback",
+        "preferred_channel=telephone"
+      ],
+      "requires_human_approval": true
+    },
+    "interpretation": "Decisao gerada pela mesma politica Thompson Sampling persistida e usada no serving; os reason codes explicam o contexto operacional da recomendacao."
+  },
+  {
+    "case_id": "CASE-005",
+    "segment": "low_confidence",
+    "context": {
+      "customer_ref": "BM-024013",
+      "contact": "telephone",
+      "campaign": 1,
+      "previous": 1,
+      "poutcome": "failure",
+      "loan": "no",
+      "housing": "yes",
+      "month": "oct",
+      "day_of_week": "tue"
+    },
+    "recommendation": {
+      "offer_id": "education_content",
+      "policy": "thompson_sampling",
+      "policy_version": "thompson-sampling-v1",
+      "posterior_mean_reward": 0.1778,
+      "reason_codes": [
+        "segment=low_confidence",
+        "offer=education_content",
+        "preferred_channel=telephone",
+        "has_previous_campaign_history"
+      ],
+      "requires_human_approval": false
+    },
+    "interpretation": "Decisao gerada pela mesma politica Thompson Sampling persistida e usada no serving; os reason codes explicam o contexto operacional da recomendacao."
+  }
+]

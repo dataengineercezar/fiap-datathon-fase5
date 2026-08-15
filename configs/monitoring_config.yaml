@@ -1,0 +1,15 @@
+drift:
+  warning_psi: 0.10
+  retrain_psi: 0.20
+  min_rows: 50
+
+service_level:
+  latency_p95_ms: 800
+  error_rate_max: 0.02
+
+llm_quality:
+  faithfulness_min: 0.80
+  answer_relevancy_min: 0.80
+  context_precision_min: 0.70
+  context_recall_min: 0.70
+

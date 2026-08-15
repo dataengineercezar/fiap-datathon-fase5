@@ -1,0 +1,80 @@
+stages:
+  kaggle:
+    cmd: python -m datathon_fase5.data.kaggle_bank_marketing --output data/processed/bank_marketing_processed.csv --metadata data/processed/bank_marketing_metadata.json --reference-output data/processed/bank_marketing_reference.csv --current-output data/processed/bank_marketing_current.csv
+    deps:
+      - src/datathon_fase5/data/kaggle_bank_marketing.py
+      - data/kaggle/README.md
+    outs:
+      - data/processed/bank_marketing_processed.csv
+      - data/processed/bank_marketing_metadata.json
+      - data/processed/bank_marketing_reference.csv
+      - data/processed/bank_marketing_current.csv
+
+  enrichment:
+    cmd: python -m datathon_fase5.data.enrichment --processed data/processed/bank_marketing_processed.csv --output-dir data/synthetic_enrichment --reports-dir reports
+    deps:
+      - data/processed/bank_marketing_processed.csv
+      - src/datathon_fase5/data/enrichment.py
+    outs:
+      - data/synthetic_enrichment/offer_catalog.csv
+      - data/synthetic_enrichment/offer_events.csv
+      - data/synthetic_enrichment/delayed_rewards.csv
+      - reports/data-generation.md
+
+  eda:
+    cmd: python -m datathon_fase5.data.eda --data data/processed/bank_marketing_processed.csv --target converted --output docs/eda_report.md
+    deps:
+      - data/processed/bank_marketing_processed.csv
+      - src/datathon_fase5/data/eda.py
+    outs:
+      - docs/eda_report.md
+
+  knowledge:
+    cmd: python -m datathon_fase5.data.knowledge --knowledge-dir data/knowledge_base --golden-set data/golden_set/golden_set.json
+    deps:
+      - src/datathon_fase5/data/knowledge.py
+    outs:
+      - data/knowledge_base
+      - data/golden_set/golden_set.json
+
+  train:
+    cmd: python -m datathon_fase5.models.train --data data/processed/bank_marketing_processed.csv --target converted
+    deps:
+      - data/processed/bank_marketing_processed.csv
+      - src/datathon_fase5/features/feature_engineering.py
+      - src/datathon_fase5/models/train.py
+    outs:
+      - artifacts/metrics.json
+      - artifacts/model.joblib
+
+  drift:
+    cmd: python -m datathon_fase5.monitoring.drift --reference data/processed/bank_marketing_reference.csv --current data/processed/bank_marketing_current.csv --output artifacts/drift_report.json
+    deps:
+      - data/processed/bank_marketing_reference.csv
+      - data/processed/bank_marketing_current.csv
+      - src/datathon_fase5/monitoring/drift.py
+    outs:
+      - artifacts/drift_report.json
+
+  rag_eval:
+    cmd: python -m datathon_fase5.evaluation.run_rag_eval --knowledge-dir data/knowledge_base --golden-set data/golden_set/golden_set.json --output artifacts/rag_metrics.json
+    deps:
+      - data/knowledge_base
+      - data/golden_set/golden_set.json
+      - src/datathon_fase5/agent/rag_pipeline.py
+      - src/datathon_fase5/evaluation/ragas_eval.py
+      - src/datathon_fase5/evaluation/run_rag_eval.py
+    outs:
+      - artifacts/rag_metrics.json
+
+  policy_eval:
+    cmd: python -m datathon_fase5.evaluation.offline_policy_eval --processed data/processed/bank_marketing_processed.csv --metrics artifacts/policy_metrics.json --report reports/offline-evaluation.md --golden data/golden_set/evaluation_cases.jsonl
+    deps:
+      - data/processed/bank_marketing_processed.csv
+      - src/datathon_fase5/data/enrichment.py
+      - src/datathon_fase5/policies/bandit.py
+      - src/datathon_fase5/evaluation/offline_policy_eval.py
+    outs:
+      - artifacts/policy_metrics.json
+      - reports/offline-evaluation.md
+      - data/golden_set/evaluation_cases.jsonl

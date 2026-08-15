@@ -1,0 +1,57 @@
+{
+  "policy": "thompson_sampling",
+  "policy_version": "thompson-sampling-v1",
+  "seed": 42,
+  "alpha": {
+    "cellular_ready": {
+      "term_deposit_standard": 3759.0,
+      "term_deposit_bonus": 3.0,
+      "education_content": 3.0,
+      "advisor_callback": 14.0
+    },
+    "prior_success": {
+      "term_deposit_standard": 1.0,
+      "term_deposit_bonus": 491.0,
+      "education_content": 2.0,
+      "advisor_callback": 2.0
+    },
+    "low_confidence": {
+      "term_deposit_standard": 1.0,
+      "term_deposit_bonus": 5.0,
+      "education_content": 993.0,
+      "advisor_callback": 3.0
+    },
+    "needs_guidance": {
+      "term_deposit_standard": 3.0,
+      "term_deposit_bonus": 2.0,
+      "education_content": 1.0,
+      "advisor_callback": 3532.0
+    }
+  },
+  "beta": {
+    "cellular_ready": {
+      "term_deposit_standard": 13399.0,
+      "term_deposit_bonus": 45.0,
+      "education_content": 54.0,
+      "advisor_callback": 124.0
+    },
+    "prior_success": {
+      "term_deposit_standard": 15.0,
+      "term_deposit_bonus": 835.0,
+      "education_content": 17.0,
+      "advisor_callback": 18.0
+    },
+    "low_confidence": {
+      "term_deposit_standard": 41.0,
+      "term_deposit_bonus": 77.0,
+      "education_content": 4591.0,
+      "advisor_callback": 63.0
+    },
+    "needs_guidance": {
+      "term_deposit_standard": 53.0,
+      "term_deposit_bonus": 43.0,
+      "education_content": 35.0,
+      "advisor_callback": 12995.0
+    }
+  }
+}

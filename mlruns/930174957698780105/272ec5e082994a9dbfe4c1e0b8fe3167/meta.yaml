@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/3_Estudos/FIAP_MLET/Fase5-MlLOPS/datathon_fase5/mlruns/930174957698780105/272ec5e082994a9dbfe4c1e0b8fe3167/artifacts
+end_time: 1779800730913
+entry_point_name: ''
+experiment_id: '930174957698780105'
+lifecycle_stage: active
+run_id: 272ec5e082994a9dbfe4c1e0b8fe3167
+run_name: bank-marketing-propensity-baseline
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779800717278
+status: 3
+tags: []
+user_id: Computador

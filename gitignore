@@ -1,0 +1,74 @@
+# ============================================================
+# Datathon Fase 05 - Git ignore
+# ============================================================
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test / lint / type-check caches
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.mypy_cache_cli/
+.mypy_cache_fresh/
+.mypy_cache_fresh2/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Notebook working copies / backups
+notebooks/01_eda_executed.ipynb
+notebooks/01_eda_pre_execution_backup.ipynb
+
+# Packaging / build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime logs / transient decision logs
+logs/
+*.log
+artifacts/decision_log.jsonl
+
+# Kaggle source data is intentionally NOT versioned.
+# Download it from the dataset URL documented in README.md.
+data/kaggle/*.csv
+
+# Generated dataset derivatives are reproducible from the Kaggle source
+# and are not required in Git because the executed notebook preserves evidence.
+data/processed/*.csv
+data/synthetic_enrichment/*.csv
+
+# Keep metadata, README, Golden Set, model/policy artifacts, reports and MLflow runs.

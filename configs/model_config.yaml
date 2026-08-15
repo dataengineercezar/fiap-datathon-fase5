@@ -1,0 +1,15 @@
+model:
+  name: bank-marketing-propensity-baseline
+  type: classification
+  target_col: converted
+  test_size: 0.2
+  random_state: 42
+
+mlflow:
+  experiment_name: datathon-fase5
+  required_tags:
+    model_name: bank-marketing-propensity-baseline
+    model_type: classification
+    owner: grupo-xx
+    phase: datathon-fase05
+    risk_level: medium

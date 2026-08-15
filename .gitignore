@@ -1,0 +1,58 @@
+﻿# Datathon Fase 05
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Tests / quality caches
+.pytest_cache/
+.pytest_tmp/
+.mypy_cache/
+.mypy_cache_cli/
+.mypy_cache_fresh/
+.mypy_cache_fresh2/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+notebooks/01_eda_executed.ipynb
+notebooks/01_eda_pre_execution_backup.ipynb
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime logs
+logs/
+*.log
+artifacts/decision_log.jsonl
+
+# Kaggle raw data - obtain using README instructions
+data/kaggle/*.csv
+
+# Reproducible generated CSVs
+data/processed/*.csv
+data/synthetic_enrichment/*.csv

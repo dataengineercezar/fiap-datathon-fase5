@@ -1,0 +1,37 @@
+{
+  "source_type": "kaggle-local",
+  "source": "..\\data\\kaggle\\bank-additional-full.csv",
+  "kaggle_reference": "https://www.kaggle.com/datasets/henriqueyamahata/bank-marketing",
+  "target": "converted",
+  "rows": 41188,
+  "columns": [
+    "customer_ref",
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "emp.var.rate",
+    "cons.price.idx",
+    "cons.conf.idx",
+    "euribor3m",
+    "nr.employed",
+    "converted"
+  ],
+  "dropped_leakage_columns": [
+    "duration"
+  ],
+  "seed": null,
+  "monitoring_reference": "..\\data\\processed\\bank_marketing_reference.csv",
+  "monitoring_current": "..\\data\\processed\\bank_marketing_current.csv",
+  "current_fraction": 0.2
+}
