@@ -849,7 +849,7 @@ demo
 - [x] README
 - [x] requirements.txt / pyproject.toml
 - [x] instruções de execução
-- [ ] repositório GitHub público — pendente até publicação final
+- [x] repositório GitHub público
 
 ### Etapa 1 — Kaggle e EDA
 
@@ -921,7 +921,7 @@ demo
 URL final:
 
 ```text
-PENDENTE — será preenchida após publicação no GitHub.
+https://github.com/dataengineercezar/fiap-datathon-fase5
 ```
 
 ---
